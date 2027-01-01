@@ -42,15 +42,15 @@
     "three": "^0.186.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.12",
     "@types/three": "^0.186.0",
-    "concurrently": "^10.0.5",
+    "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
-    "electron": "^44.5.1",
-    "electron-builder": "^26.15.3",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.2",
-    "vitest": "^5.0.3",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
     "wait-on": "^9.5.1"
   }
 }
